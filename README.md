@@ -21,7 +21,7 @@ The project follows a progressive engineering approach: full validation under **
 **Simscape tests** /Building and validating the Simscape Multibody model.
 
 **README.md**
-
+ 
 **journal.md**
 
 
